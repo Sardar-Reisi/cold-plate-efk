@@ -209,7 +209,7 @@ def plot_rmse(t, rmse_open, rmse_ekf, save=None):
 def plot_wall(g, L, T0, T_s, T_true, T_open, T_ekf, i_sensors=None, y_meas=None, sigma_meas=None,
               title="", save=None):
     """
-    Bottom-wall (GPU side) temperature along x: truth, open loop, EKF, and the sensor readings.
+    Bottom-wall (processor side) temperature along x: truth, open loop, EKF, and the sensor readings.
     T_* are dimensionless full fields; y_meas are dimensionless measurements; sigma_meas in K.
     """
     x_mm = g["x"] * L * 1e3

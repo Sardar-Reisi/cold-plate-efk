@@ -1,5 +1,5 @@
 """
-model.py -- forward model of the GPU cold-plate channel.
+model.py -- forward model of the processor cold-plate channel.
 
 Dimensionless energy equation (x~ = x/L, y~ = y/H, t~ = tU/L, T~ = (T - T0)/Ts):
 
@@ -7,7 +7,7 @@ Dimensionless energy equation (x~ = x/L, y~ = y/H, t~ = tU/L, T~ = (T - T0)/Ts):
 
     inlet   x = 0 : T = 0
     outlet  x = 1 : dT/dx = 0               (ghost point)
-    bottom  y = 0 : dT/dy = -Pe/Pe_nom      (ghost point, heat flux from the GPU)
+    bottom  y = 0 : dT/dy = -Pe/Pe_nom      (ghost point, heat flux from the processor)
     top     y = 1 : dT/dy = 0               (ghost point, adiabatic)
 
 Finite differences (upwind advection, central diffusion) give the MOL system
